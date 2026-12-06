@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.shoyahoriuchi.me/">
+  <a href="https://www.shoyahoriuchi.com/">
     <img src="https://img.shields.io/badge/PORTFOLIO-84cc16?style=flat&logo=codeforces&logoColor=0f172a" alt="Portfolio" />
   </a>
 <a href="https://www.linkedin.com/in/shoya-horiuchi-83b785278/">
@@ -37,7 +37,7 @@
   &nbsp;
   <a href="https://next-qrcode-message-web-app.vercel.app"><img src="images/projects/otodoke.svg" width="252" alt="OTODOKE LIFE — heartfelt messages delivered by QR code" /></a>
   &nbsp;
-  <a href="https://www.shoyahoriuchi.me/"><img src="images/projects/portfolio.svg" width="252" alt="Portfolio Website — an Undertale-style portfolio" /></a>
+  <a href="https://www.shoyahoriuchi.com/"><img src="images/projects/portfolio.svg" width="252" alt="Portfolio Website — an Undertale-style portfolio" /></a>
 </p>
 
 ## 01. SYSTEM
@@ -93,6 +93,6 @@ I work on an in-house web service as a full-stack engineer, covering backend, fr
 
 ## 05. CONTACT
 
-- Portfolio: [shoyahoriuchi.me](https://www.shoyahoriuchi.me/)
+- Portfolio: [shoyahoriuchi.com](https://www.shoyahoriuchi.com/)
 - LinkedIn: [shoya horiuchi](https://www.linkedin.com/in/shoya-horiuchi-83b785278/)
 - Gmail: [Send Email](mailto:diegoshoya2017@gmail.com)
